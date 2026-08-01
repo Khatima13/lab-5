@@ -1,0 +1,17 @@
+correct_pin = 1234
+attempt = 1
+
+while attempt <= 3:
+    pin = int(input("Enter PIN: "))
+
+    if pin == correct_pin:
+        print("Access granted")
+        break
+    else:
+        print("Incorrect PIN")
+        print("Attempts remaining:", 3 - attempt)
+
+    attempt = attempt + 1
+
+if attempt > 3:
+    print("Account locked")
